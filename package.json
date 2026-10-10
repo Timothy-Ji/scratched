@@ -1,0 +1,13 @@
+{
+  "name": "scratched",
+  "version": "0.1.0",
+  "description": "An Electron app",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Timothy Ji",
+  "devDependencies": {
+    "electron": "^44.7.0"
+  }
+}
