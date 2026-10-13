@@ -9,17 +9,26 @@ npm install
 npm run dev
 ```
 
+## Packages
+
+| Package              | Description                       |
+| -------------------- | --------------------------------- |
+| `scratched-desktop/` | Electron + React desktop app      |
+| `scratched-web/`     | Web app (not started)             |
+| `scratched-server/`  | Server (not started)              |
+
 ## Scripts
 
 | Script              | Description                                  |
 | ------------------- | -------------------------------------------- |
-| `npm run dev`       | Start the app with hot reload                |
-| `npm run build`     | Typecheck and build to `out/`                |
-| `npm run preview`   | Run the production build                     |
-| `npm run typecheck` | Typecheck main/preload and renderer          |
+| `npm run dev`       | Start the desktop app with hot reload        |
+| `npm run build`     | Typecheck and build every package            |
+| `npm run typecheck` | Typecheck every package                      |
 
-## Structure
+Run a script in one package with `npm run <script> -w <package>`, e.g. `npm run preview -w scratched-desktop`.
 
-- `src/main/` — main process (window creation, app lifecycle)
-- `src/preload/` — bridge exposing a typed `window.api` to the renderer
-- `src/renderer/` — React UI (`src/renderer/src/App.tsx` is the entry component)
+## Desktop structure
+
+- `scratched-desktop/src/main/` — main process (window creation, app lifecycle)
+- `scratched-desktop/src/preload/` — bridge exposing a typed `window.api` to the renderer
+- `scratched-desktop/src/renderer/` — React UI (`src/renderer/src/App.tsx` is the entry component)
